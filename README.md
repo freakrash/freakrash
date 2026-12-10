@@ -1,0 +1,24 @@
+### Physician building medical AI
+
+I am a medical doctor who writes code. I work on medical imaging pipelines,
+clinical prediction models and evidence-grounded clinical tools, and I care
+about results that hold up clinically, not just on a leaderboard.
+
+**Available for freelance and part-time work** in medical imaging, clinical data
+analysis and health research.
+
+#### Selected work
+
+| Project | What it is | Status |
+|---|---|---|
+| [ACL oblique MRI synthesis](https://github.com/freakrash/ACL_oblique_synth) | DICOM-to-tensor preprocessing and multi-plane registration for paired knee MRI synthesis | Preprocessing and registration complete |
+| [Undiagnosed CKD case-finding (NHANES)](https://github.com/freakrash/Case-finding-for-undiagnosed-CKD-in-NHANES) | Survey-weighted prediction models with calibration, decision curves and equity subgroups, in R | Analysis code |
+| [Clinical guidelines RAG](https://github.com/freakrash/Clinical-Guidelines-RAG-Grounded-Q-A-with-Citations) | Question answering over guideline PDFs with page-level citations; refuses when evidence is missing | Code |
+| [Chest X-ray pneumonia detection](https://github.com/freakrash/Chest-X-Ray-Pneumonia-Detection-DenseNet-121-Grad-CAM) | DenseNet-121 transfer learning with Grad-CAM | Code |
+| [Brain MRI tumour segmentation](https://github.com/freakrash/Brain-MRI-Tumor-Segmentation-PyTorch-U-Net) | 2D U-Net on multi-modal MRI | Code; training results pending |
+
+#### Tools
+
+Python, PyTorch, MONAI, SimpleITK, R (survey, mice)
+
+<sub>Projects here are research and portfolio work on public or de-identified data. None is a medical device.</sub>
