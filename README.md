@@ -11,6 +11,7 @@ analysis and health research.
 
 | Project | What it is | Status |
 |---|---|---|
+| [Kardia EKG extractor](https://github.com/freakrash/kardia-ekg-extractor) | Heart rate, HRV and QT/QTc from KardiaMobile ECG PDFs, with exact waveform recovery and quality flags | Tested (23 unit tests, synthetic ground truth) |
 | [ACL oblique MRI synthesis](https://github.com/freakrash/ACL_oblique_synth) | DICOM-to-tensor preprocessing and multi-plane registration for paired knee MRI synthesis | Preprocessing and registration complete |
 | [Undiagnosed CKD case-finding (NHANES)](https://github.com/freakrash/Case-finding-for-undiagnosed-CKD-in-NHANES) | Survey-weighted prediction models with calibration, decision curves and equity subgroups, in R | Analysis code |
 | [Clinical guidelines RAG](https://github.com/freakrash/Clinical-Guidelines-RAG-Grounded-Q-A-with-Citations) | Question answering over guideline PDFs with page-level citations; refuses when evidence is missing | Code |
