@@ -11,6 +11,7 @@ analysis and health research.
 
 | Project | What it is | Status |
 |---|---|---|
+| [Skin-lesion classification and calibration](https://github.com/freakrash/skin-lesion-calibration) | ResNet-18 trained from scratch on DermaMNIST (7 classes); class weighting compared over 3 seeds, with temperature scaling, calibration error, bootstrap intervals and per-class sensitivity | Trained; held-out test results in the README (macro AUC 0.94) |
 | [Kardia EKG extractor](https://github.com/freakrash/kardia-ekg-extractor) | Heart rate, HRV and QT/QTc from KardiaMobile ECG PDFs, with exact waveform recovery and quality flags | Tested (23 unit tests, synthetic ground truth) |
 | [ACL oblique MRI synthesis](https://github.com/freakrash/ACL_oblique_synth) | DICOM-to-tensor preprocessing and multi-plane registration for paired knee MRI synthesis | Preprocessing and registration complete |
 | [Undiagnosed CKD case-finding (NHANES)](https://github.com/freakrash/Case-finding-for-undiagnosed-CKD-in-NHANES) | Survey-weighted prediction models with calibration, decision curves and equity subgroups, in R | Analysis code |
