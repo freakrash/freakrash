@@ -11,6 +11,7 @@ analysis and health research.
 
 | Project | What it is | Status |
 |---|---|---|
+| [Split leakage audit](https://github.com/freakrash/split-leakage-audit) | Tool that checks whether a dataset's train/validation/test splits share exact or near-duplicate images, with a planted-copy test of its own detection rate; run on DermaMNIST, PneumoniaMNIST and Kvasir-SEG | Run; findings in the README (24 of 2,005 DermaMNIST test images have a near-copy in training) |
 | [Colon polyp segmentation](https://github.com/freakrash/polyp-segmentation) | Small U-Net trained from scratch on Kvasir-SEG colonoscopy frames; cross-entropy vs Dice + cross-entropy loss compared over 3 seeds and by polyp size, with an image-blind baseline | Trained; held-out test results in the README (Dice 0.82; no reliable difference between losses) |
 | [Chest X-ray enhancement](https://github.com/freakrash/xray-enhancement) | U-Net and DnCNN trained to denoise and sharpen simulated low-dose chest X-rays, against tuned classical filters, across five dose levels and 3 seeds | Trained; held-out test results in the README (+2.0 dB PSNR over the best filter) |
 | [Skin-lesion classification and calibration](https://github.com/freakrash/skin-lesion-calibration) | ResNet-18 trained from scratch on DermaMNIST (7 classes); class weighting compared over 3 seeds, with temperature scaling, calibration error, bootstrap intervals and per-class sensitivity | Trained; held-out test results in the README (macro AUC 0.94) |
